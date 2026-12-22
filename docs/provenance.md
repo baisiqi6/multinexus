@@ -25,18 +25,16 @@ https://github.com/mikatachan/discord-nexus
 ## 授权与署名
 
 原项目 README 中标注 License 为 MIT，但仓库内没有独立的 LICENSE 文件。
-本仓库使用标准 MIT 正文，署名如下：
+本仓库采用分层署名与许可说明：
 
-```
-Copyright (c) 2026 mikatachan and discord-nexus contributors
-Copyright (c) 2026 baisiqi6 and MultiNexus contributors
-```
+- **本仓库自有新增与修改部分**：采用根目录的 [MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE)（`Copyright (c) 2026 baisiqi6`）。
+- **源自上游 `mikatachan/discord-nexus` 的原始代码**：保留其原有 MIT 许可与版权声明，全文见 [`LICENSES/UPSTREAM-DISCORD-NEXUS-MIT.txt`](../LICENSES/UPSTREAM-DISCORD-NEXUS-MIT.txt)（`Copyright (c) 2026 mikatachan and discord-nexus contributors`）。
 
 约定：
 
-- 原始代码归原作者与 contributors 所有。
-- 本仓库新增和修改的代码归当前维护者所有。
-- 后续发布、分享或二次分发时保留 MIT License 与本来源说明。
+- 上游原始代码归原作者与 contributors 所有，并继续遵循原 MIT 许可，不剥离上游版权与许可声明。
+- 本仓库新增和修改的代码归当前维护者所有，遵循根目录 `MITNC-1.0`。
+- 后续发布、分享或二次分发时同时保留根目录 `LICENSE`、上游 MIT 许可文件与本来源说明。
 
 ## Clean Export
 
