@@ -1,5 +1,7 @@
 # MultiNexus
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > 本仓库是 MultiNexus 受支持的公开稳定版本与社区入口。已停止维护的 [`baisiqi6/discord-nexus`](https://github.com/baisiqi6/discord-nexus) 只作为历史 lineage 保留；来源与授权说明见 [docs/provenance.md](docs/provenance.md)。
 
 MultiNexus 是一个 agent 执行织物，用于将可替换的托管和外部 agent 运行时 — 包括 Claude Code、Codex、Qoder、Grok Build、OpenCode、Hermes、OMP、ZCode 和支持 ACP v1 的 agent — 连接到持久的项目工作。
@@ -399,4 +401,4 @@ E4B_MODEL=gemma-3-4b-it
 
 ## 许可证
 
-MIT — 见 [LICENSE](LICENSE)。
+本项目自有新增与修改部分采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)；源自上游 `discord-nexus` 的原始代码保留原 [MIT License](LICENSES/UPSTREAM-DISCORD-NEXUS-MIT.txt)，详见 [docs/provenance.md](docs/provenance.md)。
